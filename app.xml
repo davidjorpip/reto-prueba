@@ -1,0 +1,119 @@
+<xml>
+  <targetplatform simulator="Nexus5">Android</targetplatform>
+  <template bottomadtype="none" defaultPageTransition="none" globalLogo="" id="BlankTemplate777" isUniversalApp="false" price="199.99" scaleWebPagesToBaseResolution="false" topadtype="none" fbnadsheight="300" fbnabannerheight="100" interstitialadtype="none" />
+  <prop id="appname" title="App Name">Steps to Christ</prop>
+  <prop id="tab1text" title="Tab1 Text">
+  </prop>
+  <prop id="tab1icon" title="Tab1 Icon">
+  </prop>
+  <prop id="tab2text" title="Tab2 Text">
+  </prop>
+  <prop id="tab2icon" title="Tab2 Icon">
+  </prop>
+  <prop id="tab3text" title="Tab3 Text">
+  </prop>
+  <prop id="tab3icon" title="Tab3 Icon">
+  </prop>
+  <prop id="tab4text" title="Tab4 Text">
+  </prop>
+  <prop id="tab4icon" title="Tab4 Icon">
+  </prop>
+  <planname>Basic</planname>
+  <navigation type="simple">
+    <items>
+      <item icon="cover.png" text="tab1" />
+      <item icon="index.png" text="tab2" />
+      <item icon="content.png" text="tab3" />
+      <item icon="coffee.png" text="tab4" />
+    </items>
+  </navigation>
+  <hostedresources>
+  </hostedresources>
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo01.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo02.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo03.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo04.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo05.html" interstitialadtype="admob" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo06.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo07.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo08.html" interstitialadtype="none" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo09.html" interstitialadtype="none" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo10.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo11.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo12.html" interstitialadtype="admob" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="capitulo13.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <restrictedaccess>
+    <feature enabled="true" id="announcements" />
+    <feature enabled="true" id="calendar" />
+    <feature enabled="true" id="coupon" />
+    <feature enabled="true" id="geofences" />
+    <feature enabled="true" id="loyalty" />
+    <feature enabled="true" id="map" />
+    <feature enabled="true" id="productorder" />
+    <feature enabled="true" id="pushnotifications" />
+    <feature enabled="true" id="Booking" />
+  </restrictedaccess>
+  <rateapp actionmessage="" appleid="" cancelmessage="" message="" rateatlaunch="no" rateatrelaunch="no" remindmessage="" />
+  <ads allowUsingAdvertisingId="true" />
+  <admobpublisher id="ca-app-pub-1276582721114921/3038003492" interstitialUnitId="ca-app-pub-1276582721114921/5991469895" admobNativeAppId="ca-app-pub-1276582721114921~1561270294" admobNativeId="" />
+  <doubleclickpublisher unitId="" />
+  <pollfish apiKey="" padding="0" position="na" />
+  <revmobappid id="-" />
+  <scads refreshRate="30" />
+  <googleanalyticsid id="" />
+  <localizablelanguage value="en" />
+  <paypalappid id="" />
+  <fbapp apikey="" />
+  <androidAppLicensing enabled="false" publicKey="" />
+  <apkExpansionFiles enabled="false" />
+  <androidInAppBilling enabled="false" />
+  <android installLocation="auto" />
+  <pdftron licenseKey="" />
+  <rotationapp>false</rotationapp>
+  <webView bouncesEnabled="false" externalSiteZoomEnabled="false" hideLoadingAnimation="false" />
+  <sharepointclient password="" url="" username="" />
+  <appstorelink>
+  </appstorelink>
+  <googleMaps androidApiV2Key="" />
+  <webapp iconsStyle="precomposed" inAppLinks="false" offlineModeEnabled="false" statusBarStyle="default" />
+  <locationServices>
+    <inUseDescription>
+    </inUseDescription>
+    <alwaysDescription>
+    </alwaysDescription>
+  </locationServices>
+  <inAppSettings>
+    <setting enabled="false" id="forceSync" />
+    <setting enabled="false" id="clearResources" />
+    <setting enabled="false" id="restoreInAppPurchase" />
+  </inAppSettings>
+  <page backgroundColor="" bottomadtype="none" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" id="index.html" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="" title="" topadtype="none" transition="NONE" type="html" zoomEnabled="false" />
+  <androidC2DM altEnabled="true" enabled="true" />
+  <androidpermissions>
+    <permission enabled="true" name="android.permission.INTERNET" />
+    <permission enabled="false" name="android.permission.ACCESS_COARSE_LOCATION" />
+    <permission enabled="false" name="android.permission.ACCESS_FINE_LOCATION" />
+    <permission enabled="false" name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <permission enabled="false" name="android.permission.ACCESS_NETWORK_STATE" />
+    <permission enabled="false" name="android.permission.READ_PHONE_STATE" />
+    <permission enabled="false" name="android.permission.RECORD_AUDIO" />
+    <permission enabled="false" name="android.permission.CAMERA" />
+    <permission name="android.permission.FOREGROUND_SERVICE" enabled="false" />
+  </androidpermissions>
+  <androidversion>1.1</androidversion>
+  <androidversioncode>14</androidversioncode>
+  <androidbundlename>com.adventist.steps.christ</androidbundlename>
+  <androidshortappname>Steps to Christ</androidshortappname>
+  <syncenabled>true</syncenabled>
+  <page backgroundColor="none" bottomadtype="none" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="menu.html" interstitialadtype="admob" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="none" title="" topadtype="none" transition="NONE" transitionsound="" type="iconmenu" zoomEnabled="false" />
+  <page backgroundColor="none" bottomadtype="admob" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="beliefs.html" interstitialadtype="admob" interstitialadview="fullscreen" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <baiduMaps baiduMapsApiKeyAndroid="" baiduMapsApiKeyiOS="" />
+  <page backgroundColor="" bottomadtype="none" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidetabbaratpush="no" id="indexCOPY.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <page backgroundColor="" bottomadtype="none" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidetabbaratpush="no" id="index_con_mas_apps.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="no" slidepageid="none" slidetransition="slide" title="" topadtype="none" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <file id="appStyles.xml" newsfile="yes">
+  </file>
+  <airpush apiKey="" appId="" interstitialAdType="" />
+  <page backgroundColor="none" bottomadtype="inherited" dynamicdata="false" hasfields="no" hasreviewhtmlkey="no" hasreviews="no" hassend="no" hidebottombaratpush="no" hidetabbaratpush="no" id="privacidad.html" interstitialadtype="none" jsonurl="" kind="html" loadWebUrlsInSameWebView="false" logo="" shownavbar="yes" slidepageid="none" slidetransition="slide" title="Privacy Policy" topadtype="inherited" transition="NONE" transitionsound="" type="html" zoomEnabled="false" />
+  <targetdevicesize>100</targetdevicesize>
+  <skippables adUnitIdSki="" interstitialAdUnitIdSki="" />
+</xml>
