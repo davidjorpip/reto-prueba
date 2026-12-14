@@ -1,0 +1,6 @@
+# Configuración del check de enlaces (lychee)
+# external:// es el esquema propio del generador de la app para abrir el navegador; no es un enlace real.
+exclude = ["^external://"]
+max_retries = 2
+timeout = 20
+accept = ["200..=299", "429"]
